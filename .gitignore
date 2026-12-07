@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# KARTRL PROJECT
+checkpoints/
+runs/
+tb/
+videos/
+data/demos.npz
+*.mp4
+.DS_Store
