@@ -1,0 +1,254 @@
+{
+  "tracks": [
+    "lighthouse"
+  ],
+  "seed": 0,
+  "laps": 30,
+  "random_episodes": 10,
+  "demo_steps": 10833,
+  "random_steps": 1627,
+  "observation_dim": 152,
+  "guard_progress": true,
+  "episodes": [
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 0,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 1,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 2,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 3,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 4,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 5,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 6,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 7,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 8,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 9,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 10,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 11,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 12,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 13,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 14,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 15,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 16,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 17,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 18,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 19,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 20,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 21,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 22,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 23,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 24,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 25,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 26,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 27,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 28,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": true,
+      "seed": 29,
+      "finished": true
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1000,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1001,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1002,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1003,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1004,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1005,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1006,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1007,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1008,
+      "finished": false
+    },
+    {
+      "track": "lighthouse",
+      "expert": false,
+      "seed": 1009,
+      "finished": false
+    }
+  ]
+}

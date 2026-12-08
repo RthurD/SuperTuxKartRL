@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local reference checkout; the new package lives under src/kartrl.
+/kartrl/
+/.DS_Store
+/checkpoints/
+/runs/
+/tb/
+/data/**/demos.npz
