@@ -11,9 +11,9 @@ These are the three approaches we are comparing:
 
 | Name | GitHub | Owns |
 |----------------------|
-|Arthur Dmitriyenko|
-|Andrew Yu|
-|Kevin Zhong|
+|Arthur Dmitriyenko| @RthurD | Double DQN, evaluation, plots, videos
+|Andrew Yu| @andrewyu54 | PPO, BC->PPO, multitrack
+|Kevin Zhong| @guorenzgr |  Environment, reward, demos, experiments
 
 # Setup (Python 3.10-3.13)
 ```
@@ -24,3 +24,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
 ```
+
+# Layout
+| Path | What it is |
+|-------------------|
+| `kartrl/` | Python package: game wrapper and shared settings
+| `tools/` | Helper scripts
+| `data/` | Normalization stats
+| `tests/` | Automated tests
+| `results/` | Small result files (CSV / JSON / PNG)
+| `docs/` | Report and slides
