@@ -1,6 +1,8 @@
 # SuperTuxKartRL
 CS175: PPO vs. BC+PPO vs. Double DQN in SuperTuxKart
 
+Environment setup, demonstration collection, and experiment launcher instructions:
+[docs/environment.md](docs/environment.md).
 We train reinforcement learning agents to race a full lap of SuperTuxKart.
 These are the three approaches we are comparing:
 - Double DQN: learns a value for each action (PyTorch)
