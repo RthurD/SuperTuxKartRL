@@ -18,21 +18,23 @@ These are the three approaches we are comparing:
 |Kevin Zhong| @guorenzgr |  Environment, reward, demos, experiments
 
 # Setup (Python 3.10-3.13)
-```
-bash
-git clone <https://github.com/RthurD/SuperTuxKartRL.git>
+```bash
+git clone https://github.com/RthurD/SuperTuxKartRL.git
 cd SuperTuxKartRL
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
+pip install -e .
 ```
 
 # Layout
 | Path | What it is |
 |-------------------|
-| `kartrl/` | Python package: game wrapper and shared settings
+| `src/kartrl/` | Python package: game wrapper and shared settings
 | `tools/` | Helper scripts
 | `data/` | Normalization stats
 | `tests/` | Automated tests
 | `results/` | Small result files (CSV / JSON / PNG)
-| `docs/` | Report and slides
+| `train_ppo.py`, `train_dqn.py`, `pretrain_bc.py` | Training scripts
+| `evaluate.py`, `plot.py`, `record.py`, `watch.py` | Evaluations, graphs, videos, viewing
+| `run_*.sh/`, `make_videos.sh` | Experiment and video recipes
