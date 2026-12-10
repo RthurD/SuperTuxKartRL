@@ -1,1 +1,0 @@
-"""KartRL: reinforcement learning agents for SuperTuxKart."""
