@@ -229,3 +229,11 @@ __marimo__/
 /runs/
 /tb/
 /data/**/demos.npz
+# KARTRL PROJECT
+checkpoints/
+runs/
+tb/
+videos/
+data/demos.npz
+*.mp4
+.DS_Store
