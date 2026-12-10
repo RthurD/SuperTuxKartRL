@@ -1,7 +1,7 @@
 """Checkpoint metadata and normalization shared by training, watching and evaluation."""
 import json
 from pathlib import Path
-from .kartrl import config as C
+from . import config as C
 
 
 def checkpoint_context(path=None, obs_stats=None):
