@@ -27,14 +27,32 @@ pip install -r requirements.txt -r requirements-dev.txt
 pip install -e .
 ```
 
-# Layout
+# Files
 | Path | What it is |
 |------|------------|
-| `src/kartrl/` | Python package: game wrapper and shared settings
-| `tools/` | Helper scripts
-| `data/` | Normalization stats
-| `tests/` | Automated tests
-| `results/` | Small result files (CSV / JSON / PNG)
-| `train_ppo.py`, `train_dqn.py`, `pretrain_bc.py` | Training scripts
-| `evaluate.py`, `plot.py`, `record.py`, `watch.py` | Evaluations, graphs, videos, viewing
-| `run_*.sh/`, `make_videos.sh` | Experiment and video recipes
+| `project.ipynb` | Demo notebook: loads sample data and trained models, shows their decisions and our results |
+| `project.html` | The notebook with all outputs shown |
+| `demo/` | Sample data and 3 trained models (PPO, BC+PPO, DQN) used by the notebook |
+| `src/kartrl/env.py` | Game wrapper: observations, 7 actions, reward, progress guard |
+| `src/kartrl/config.py` | Shared settings (tracks, step length, file paths) |
+| `src/kartrl/experiment.py`, `validation.py` | Multi-track helpers and best-checkpoint selection |
+| `train_ppo.py` | Trains PPO, BC+PPO and multi-track PPO |
+| `train_dqn.py` | Trains Double DQN |
+| `pretrain_bc.py` | Copies the built-in Al |
+| `evaluate.py` | Tests a model for N laps and saves lap times |
+| `plot.py` | Plots learning curves |
+| `record.py`, `watch.py` | Records a lap to video / watches an agent drive |
+| `run_all.sh`, `run_eval.py` | Trains and evaluates all Lighthouse experiments |
+| `run_stretch.sh`, `run_guard.py`, `run_eval_snow.sh` |  |
+| `make_videos.sh` | Renders all videos |
+| `tools/collect_demos.py` | Records built-in Al driving and normalization stats |
+| `tools/check_env.py` | Environment sanity checks |
+| `tools/summarize.py`, `summarize_tracks.py` | Turns results into summary tables |
+| `tools/make_demo.py` | Builds the 'demo/' folder for the notebook |
+| `tools/experiment_common.sh` | Shared settings for the 'run_*.sh' scripts |
+| `tests/` | Automated tests |
+| `data/` | Normalization stats and demo collection info |
+| `results/` | Result tables (CSV / JSON) and plots (PNG) |
+| `docs/environment.md` | Environment notes |
+| `docs/presentation.pdf` | Slides from our final presentation |
+| `requirements.txt`, `requirements-dev.txt`, `pyproject.toml` | Dependencies and package setup |
