@@ -1,0 +1,4 @@
+{"label": "ppo_on_zen_s0", "kind": "ppo", "track": "zengarden", "episodes": 20, "mean_return": -19.20228530883791, "completion_rate": 0.0, "mean_lap_time_s": null, "best_lap_time_s": null, "mean_progress_m": 387.94557495117186}
+{"label": "ppo_on_zen_s1", "kind": "ppo", "track": "zengarden", "episodes": 20, "mean_return": -0.3871057128906944, "completion_rate": 0.7, "mean_lap_time_s": 41.39999999999999, "best_lap_time_s": 40.400000000000006, "mean_progress_m": 908.2289428710938}
+{"label": "ppo_on_zen_s2", "kind": "ppo", "track": "zengarden", "episodes": 20, "mean_return": -87.78062294006352, "completion_rate": 0.0, "mean_lap_time_s": null, "best_lap_time_s": null, "mean_progress_m": 1152.0033348083496}
+{"label": "ai_zen", "kind": "ai", "track": "zengarden", "episodes": 20, "mean_return": 47.260153503417975, "completion_rate": 1.0, "mean_lap_time_s": 33.010000000000005, "best_lap_time_s": 30.400000000000002, "mean_progress_m": 711.6515350341797}
