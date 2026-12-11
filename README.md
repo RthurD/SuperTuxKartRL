@@ -32,6 +32,7 @@ pip install -e .
 |------|------------|
 | `project.ipynb` | Demo notebook: loads sample data and trained models, shows their decisions and our results |
 | `project.html` | The notebook with all outputs shown |
+| `docs/contributions` | Each team member's individual contribution statement |
 | `demo/` | Sample data and 3 trained models (PPO, BC+PPO, DQN) used by the notebook |
 | `src/kartrl/env.py` | Game wrapper: observations, 7 actions, reward, progress guard |
 | `src/kartrl/config.py` | Shared settings (tracks, step length, file paths) |
