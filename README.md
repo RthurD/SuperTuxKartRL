@@ -12,7 +12,7 @@ These are the three approaches we are comparing:
 # Team
 
 | Name | GitHub | Owns |
-|----------------------|
+|------|--------|------|
 |Arthur Dmitriyenko| @RthurD | Double DQN, evaluation, plots, videos
 |Andrew Yu| @andrewyu54 | PPO, BC->PPO, multitrack
 |Kevin Zhong| @guorenzgr |  Environment, reward, demos, experiments
@@ -29,7 +29,7 @@ pip install -e .
 
 # Layout
 | Path | What it is |
-|-------------------|
+|------|------------|
 | `src/kartrl/` | Python package: game wrapper and shared settings
 | `tools/` | Helper scripts
 | `data/` | Normalization stats
