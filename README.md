@@ -43,7 +43,7 @@ pip install -e .
 | `plot.py` | Plots learning curves |
 | `record.py`, `watch.py` | Records a lap to video / watches an agent drive |
 | `run_all.sh`, `run_eval.py` | Trains and evaluates all Lighthouse experiments |
-| `run_stretch.sh`, `run_guard.py`, `run_eval_snow.sh` |  |
+| `run_stretch.sh`, `run_guard.py`, `run_eval_snow.sh` | Trains and evaluates the Snowtuxpeak experiments |
 | `make_videos.sh` | Renders all videos |
 | `tools/collect_demos.py` | Records built-in Al driving and normalization stats |
 | `tools/check_env.py` | Environment sanity checks |
